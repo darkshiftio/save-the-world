@@ -14,7 +14,9 @@ Ideas for apps and games that make life better for real humans, voted on by the 
 
 ## The Save the World Network
 
-Companies and teams join the Save the World Network, the coalition behind the mission, with one good thing: reducing waste, giving back, respecting
+The Save the World Network, the coalition behind the mission, has two halves: the Save the World Provider Network, for
+the companies others build on (data centers, clouds and AI providers), and the Save the World Consumer Network, for the
+companies that build on them. Companies and teams join with one good thing: reducing waste, giving back, respecting
 people, or a free app for humans. Each is an issue labelled `good thing`, filed with
 [the form](https://github.com/darkshiftio/save-the-world/issues/new?template=good-thing.yml), and the community votes
 on it with a 👍. The [network leaderboard](https://darkshift.io/save-the-world/leaderboard/#network) counts each

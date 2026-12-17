@@ -26,6 +26,16 @@ body:
       placeholder: Darkshift
     validations:
       required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Which network are you joining?
+      description: Providers are the companies others build on. Consumers build on them. A company in both can file a good thing in each.
+      options:
+        - Save the World Consumer Network (we build on clouds, data centers or AI)
+        - Save the World Provider Network (we run data centers, a cloud or AI that others build on)
+    validations:
+      required: true
   - type: input
     id: site
     attributes:
