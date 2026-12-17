@@ -9,12 +9,12 @@ Ideas for apps and games that make life better for real humans, voted on by the 
   [open one here](https://github.com/darkshiftio/save-the-world/issues/new?template=idea.yml).
 - **Watch** the most-voted ideas get built live, with founders who share the vision, on
   [Save the World](https://darkshift.io/live/).
-- **Join the network** with [one good thing](https://github.com/darkshiftio/save-the-world/issues/new?template=good-thing.yml)
+- **Join the Save the World Network** with [one good thing](https://github.com/darkshiftio/save-the-world/issues/new?template=good-thing.yml)
   your company or team did, one thought beyond the industry minimum.
 
-## The network
+## The Save the World Network
 
-Companies and teams join the Save the World network with one good thing: reducing waste, giving back, respecting
+Companies and teams join the Save the World Network, the coalition behind the mission, with one good thing: reducing waste, giving back, respecting
 people, or a free app for humans. Each is an issue labelled `good thing`, filed with
 [the form](https://github.com/darkshiftio/save-the-world/issues/new?template=good-thing.yml), and the community votes
 on it with a 👍. The [network leaderboard](https://darkshift.io/save-the-world/leaderboard/#network) counts each
