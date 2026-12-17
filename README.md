@@ -1,6 +1,7 @@
 # Save the World
 
-Ideas for apps and games that make life better for real humans, voted on by the community. It's part of
+Ideas for apps and games that make life better for real humans, and for the Save the World Network itself, voted on by
+the community. The door stays open: anyone can add one, any time. It's part of
 [Save the World](https://darkshift.io/save-the-world/), Darkshift's mission.
 
 - **Vote** with a 👍 on an [idea](https://github.com/darkshiftio/save-the-world/issues?q=is%3Aissue+is%3Aopen+label%3Aidea+sort%3Areactions-%2B1-desc)
