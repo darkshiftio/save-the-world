@@ -1,12 +1,12 @@
 name: A good thing we did
-description: Join the Save the World network with one good thing, one thought beyond the industry minimum. The community votes with a 👍.
+description: Join the Save the World Network with one good thing, one thought beyond the industry minimum. The community votes with a 👍.
 title: "Good thing: "
 labels: ["good thing"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for joining the network. One good thing is all it takes: one thought beyond the industry minimum,
+        Thanks for joining the Save the World Network. One good thing is all it takes: one thought beyond the industry minimum,
         done and shared. It lands on the [network leaderboard](https://darkshift.io/save-the-world/leaderboard/#network)
         within a minute, and the community votes on it with a 👍.
 
