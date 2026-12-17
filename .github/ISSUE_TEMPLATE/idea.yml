@@ -1,5 +1,5 @@
 name: An idea to save the world
-description: An app or a game that would make life better for real humans. The community votes with a 👍.
+description: An app or a game that would make life better for real humans, or a way to make the Save the World Network better. The community votes with a 👍.
 title: "Idea: "
 labels: ["idea"]
 body:
@@ -16,6 +16,7 @@ body:
       options:
         - An app
         - A game
+        - An idea for the Save the World Network
         - Not sure yet
     validations:
       required: true
