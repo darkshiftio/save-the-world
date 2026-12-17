@@ -1,0 +1,69 @@
+name: A good thing we did
+description: Join the Save the World network with one good thing, one thought beyond the industry minimum. The community votes with a 👍.
+title: "Good thing: "
+labels: ["good thing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for joining the network. One good thing is all it takes: one thought beyond the industry minimum,
+        done and shared. It lands on the [network leaderboard](https://darkshift.io/save-the-world/leaderboard/#network)
+        within a minute, and the community votes on it with a 👍.
+
+        Not sure where to start? Pick one:
+        - **Reduce waste:** turn off idle test environments at night, delete unused storage and old logs, use the smallest model that does the job, make your pages lighter.
+        - **Give back:** sponsor an open source project you depend on, send a fix upstream, offer a free tier to schools or nonprofits.
+        - **Respect people:** fix your worst accessibility problem, honor opt-outs in anything you crawl.
+        - **Joy:** build an idea from the [leaderboard](https://darkshift.io/save-the-world/leaderboard/#ideas) and give it away.
+
+        Everything here is public. Name your company or team, never a person, and leave out email addresses, phone
+        numbers and anything private.
+  - type: input
+    id: company
+    attributes:
+      label: Your company or team
+      description: The name the network will know you by.
+      placeholder: Darkshift
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Your website
+      placeholder: https://darkshift.io
+    validations:
+      required: false
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of good is it?
+      options:
+        - Reduce waste
+        - Give back
+        - Respect people
+        - Joy
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do?
+      description: In a few sentences, what you did that the industry minimum doesn't ask for.
+    validations:
+      required: true
+  - type: input
+    id: difference
+    attributes:
+      label: What did it save or give?
+      description: As plainly as you can, a number if you have one.
+      placeholder: Half our test environments' compute, every night and weekend
+    validations:
+      required: true
+  - type: input
+    id: proof
+    attributes:
+      label: A link that shows it
+      description: A pull request, a before-and-after, a page or a sponsorship. With a link, your good thing reads as shown; without one, as told.
+      placeholder: https://github.com/your-org/your-repo/pull/42
+    validations:
+      required: false

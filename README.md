@@ -9,10 +9,23 @@ Ideas for apps and games that make life better for real humans, voted on by the 
   [open one here](https://github.com/darkshiftio/save-the-world/issues/new?template=idea.yml).
 - **Watch** the most-voted ideas get built live, with founders who share the vision, on
   [Save the World](https://darkshift.io/live/).
+- **Join the network** with [one good thing](https://github.com/darkshiftio/save-the-world/issues/new?template=good-thing.yml)
+  your company or team did, one thought beyond the industry minimum.
+
+## The network
+
+Companies and teams join the Save the World network with one good thing: reducing waste, giving back, respecting
+people, or a free app for humans. Each is an issue labelled `good thing`, filed with
+[the form](https://github.com/darkshiftio/save-the-world/issues/new?template=good-thing.yml), and the community votes
+on it with a 👍. The [network leaderboard](https://darkshift.io/save-the-world/leaderboard/#network) counts each
+member's good things, not its size, so a team of three can top it.
+
+A good thing with a link that shows it reads as shown; one without, as told. Anyone can question one in its comments,
+in the open. Name a company or team, never a person.
 
 ## How it works
 
-Each idea is an issue labelled `idea`. Each Save the World app is an issue labelled `app`, with `in the works` until it is in humans' hands and `live` after.
+Each idea is an issue labelled `idea`, and each good thing one labelled `good thing`. Each Save the World app is an issue labelled `app`, with `in the works` until it is in humans' hands and `live` after.
 darkshift.io/save-the-world/leaderboard/ reads these issues from GitHub's public API: an issue's 👍 count is its
 votes, and its comments and recent activity are its community's pulse. An idea picked to build gets the `app` label.
 
